@@ -1,0 +1,15 @@
+{
+  "repo_id": "gpt2",
+  "revision": "main",
+  "endpoint": "https://huggingface.co",
+  "dataset": false,
+  "Includes": [
+    "data=v2/*.json"
+  ],
+  "Excludes": null,
+  "auth_set": false,
+  "commit": "607a30d783dfa663caf39e06633721c8d4cfcd7e",
+  "files": null,
+  "total_files": 0,
+  "total_size": 0
+}
